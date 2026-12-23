@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Canoa Travel | Agencia de viajes en Santo Domingo</title>
-<meta name="description" content="Agencia de viajes en Santo Domingo desde 2014. Vuelos, hoteles, resorts, cruceros, viajes en grupo y eventos corporativos. Cotiza por WhatsApp.">
+<meta name="description" content="Agencia de viajes en Santo Domingo desde 2015. Vuelos, hoteles, resorts, cruceros, viajes en grupo, eventos corporativos y más. Cotiza por WhatsApp.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="es_DO">
 <meta property="og:url" content="https://canoatravel.com/nueva/">
 <meta property="og:title" content="Canoa Travel | Agencia de viajes en Santo Domingo">
-<meta property="og:description" content="Agencia de viajes en Santo Domingo desde 2014. Vuelos, hoteles, resorts, cruceros, viajes en grupo y eventos corporativos. Cotiza por WhatsApp.">
+<meta property="og:description" content="Agencia de viajes en Santo Domingo desde 2015. Vuelos, hoteles, resorts, cruceros, viajes en grupo, eventos corporativos y más. Cotiza por WhatsApp.">
 <meta property="og:image" content="https://canoatravel.com/nueva/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,7 +29,7 @@
  "url": "https://canoatravel.com/",
  "logo": "https://canoatravel.com/nueva/assets/img/logo.webp",
  "image": "https://canoatravel.com/nueva/assets/img/og.jpg",
- "foundingDate": "2014",
+ "foundingDate": "2015",
  "email": "reservas@canoatravel.com",
  "telephone": "+1-809-683-6594",
  "address": {
@@ -93,7 +93,8 @@ h2{font-family:Antonio,Impact,sans-serif;font-weight:700;font-size:clamp(2rem,4.
 h1{font-weight:400;line-height:1;text-shadow:0 2px 18px rgba(8,48,100,.35)}
 h1 .caps{display:block;font-size:clamp(3.1rem,9.2vw,7.6rem);line-height:1.2;max-width:11.5em;text-wrap:balance}
 h1 .script{display:block;font-size:clamp(3.2rem,8.2vw,6.6rem);line-height:.95;margin-top:-.12em}
-.hero-in>p{max-width:46ch;margin:20px 0 32px;font-weight:600;font-size:1.1rem;text-shadow:0 1px 10px rgba(8,48,100,.7)}
+.hero-in>p+p{margin:6px 0 32px}
+.hero-in>p{max-width:62ch;margin:20px 0 0;font-weight:600;font-size:1.1rem;text-shadow:0 1px 10px rgba(8,48,100,.7)}
 .quote{margin-top:auto;width:100%;text-align:left;color:var(--navy)}
 .tabs{display:flex;gap:4px}
 .q-tab{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border:0;border-radius:10px 10px 0 0;background:var(--navy);color:#fff;font:700 .95rem Montserrat,sans-serif;cursor:pointer}
@@ -133,6 +134,16 @@ input:focus,textarea:focus{border-color:var(--ocean);outline:2px solid var(--oce
 .snaps img{width:100%;aspect-ratio:4/3.5;object-fit:cover}.snaps figure:nth-of-type(4) img{aspect-ratio:3/4;object-position:50% 20%}
 .snaps figcaption{padding-top:12px;font-size:.9rem;line-height:1.35}
 .snaps b{display:block;font:700 1.5rem/1.2 Antonio,sans-serif;color:var(--navy);text-transform:uppercase}
+
+.snaps button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+#gal{border:0;padding:0;background:none;max-width:none;max-height:none;margin:auto}
+#gal::backdrop{background:rgba(8,36,80,.86)}
+#gal>div{background:#fff;padding:14px;width:min(860px,calc(100vw - 24px))}
+#gal img{width:100%;max-height:calc(100svh - 190px);object-fit:contain;background:var(--shallow)}
+#gal p{padding:12px 2px 0;color:var(--ink)}#gal b{font:700 1.7rem/1.2 Antonio,sans-serif;text-transform:uppercase;color:var(--navy);margin-right:8px}
+#gal nav{display:flex;align-items:center;gap:12px;margin-top:10px}
+#gal nav button:not(.btn){width:46px;height:46px;border:0;border-radius:8px;background:var(--shallow);color:var(--navy);font:700 1.6rem/1 Montserrat,sans-serif;cursor:pointer}
+#gal .gn{font-weight:700;color:var(--navy)}#gal .btn{margin-left:auto}
 
 .dest{padding-top:clamp(30px,5vw,60px)}
 .feed{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-top:38px}
@@ -183,9 +194,10 @@ input:focus,textarea:focus{border-color:var(--ocean);outline:2px solid var(--oce
 .cruise-in{position:relative;max-width:590px;padding:clamp(70px,10vw,130px) 0}
 .cruise h2,.cruise .script{color:#fff}
 .cruise p{margin:24px 0;font-size:1.1rem;font-weight:600;max-width:40ch}
-.cruise dl{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
-.cruise dl div{background:var(--navy);border-radius:12px;padding:14px 20px;flex:1 1 200px}
-.cruise dt{font-weight:800}.cruise dd{font-size:.95rem}
+.visit{background:var(--navy);border-radius:12px;padding:20px 24px 22px;margin-bottom:28px;max-width:520px}
+.visit h3{margin:0 0 8px;font:800 1.1rem Montserrat,sans-serif}
+.visit ul{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:4px 20px}
+.visit li{font:700 1.65rem/1.3 Antonio,sans-serif;text-transform:uppercase}
 
 .corp{background:var(--navy);color:#fff;padding:clamp(56px,8vw,96px) 0}
 .corp h2{color:#fff}
@@ -266,7 +278,7 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
   <div class="wrap bar">
     <a href="#inicio" class="logo"><img src="assets/img/logo.webp" alt="Canoa Travel SRL" width="400" height="217"></a>
     <nav id="menu" aria-label="Principal" data-en-aria="Main">
-      <a href="#experiencias"><span data-en="Experiences">Experiencias</span></a>
+      <a href="#experiencias"><span data-en="Gallery">Galería</span></a>
       <a href="#internacional"><span data-en="International">Internacional</span></a>
       <a href="#nacional"><span data-en="Domestic">Nacional</span></a>
       <a href="#cruceros"><span data-en="Cruises">Cruceros</span></a>
@@ -285,7 +297,8 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
   <picture><source media="(max-width:700px)" srcset="assets/img/hero-m.webp"><img class="hero-bg" src="assets/img/hero.webp" alt="" width="1800" height="1197" fetchpriority="high"></picture>
   <div class="wrap hero-in">
     <h1><span class="caps"><span data-en="The world is full of amazing places">El mundo tiene lugares increíbles</span></span> <span class="script"><span data-en="let us show you">te los mostramos</span></span></h1>
-    <p><span data-en="Travel agency in Santo Domingo since 2014. Flights, hotels, resorts, cruises and group trips.">Agencia de viajes en Santo Domingo desde 2014. Vuelos, hoteles, resorts, cruceros y viajes en grupo.</span></p>
+    <p><span data-en="Travel agency in Santo Domingo since 2015.">Agencia de viajes en Santo Domingo desde 2015.</span></p>
+    <p><span data-en="Flights, hotels, resorts, cruises, group trips and more.">Vuelos, hoteles, resorts, cruceros, viajes en grupo y más.</span></p>
     <form id="quote-form" class="quote">
       <div class="tabs" role="group" aria-label="Tipo de viaje" data-en-aria="Trip type">
         <button type="button" class="q-tab" data-tab="flights" aria-pressed="true"><i aria-hidden="true" class="fa-solid fa-plane"></i> <span data-en="Flights">Vuelos</span></button>
@@ -306,14 +319,14 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
 <!-- GRUPOS -->
 <section id="experiencias" class="groups">
   <div class="wrap">
-    <h2 class="lockup"><span class="caps"><span data-en="Groups that already traveled">Grupos que ya viajaron</span></span> <span class="script"><span data-en="with us">con nosotros</span></span></h2>
-    <p class="lead"><span data-en="Real moments from our trips around the world, always with the Dominican flag along for the ride.">Momentos reales de nuestros viajes por el mundo, con la bandera dominicana siempre presente.</span></p>
+    <h2 class="lockup"><span class="caps"><span data-en="Photo gallery">Galería de fotos</span></span> <span class="script"><span data-en="of successful trips">de viajes exitosos</span></span></h2>
+    <p class="lead"><span data-en="Real moments from our groups around the world, always with the Dominican flag along for the ride. Tap a photo to enlarge it.">Momentos reales de nuestros grupos por el mundo, con la bandera dominicana siempre presente. Toca una foto para ampliarla.</span></p>
     <div class="snaps">
       <svg class="route" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 330C140 420 240 120 420 210S700 400 840 190 1080 60 1230 150"/></svg>
-      <figure><img src="assets/img/grupo-turquia.webp" alt="Grupo de Canoa Travel en Turquía" data-en-alt="Canoa Travel group in Turkey" width="838" height="652" loading="lazy" decoding="async"><figcaption><b><span data-en="Turkey">Turquía</span></b> <span data-en="Istanbul">Estambul</span></figcaption></figure>
-      <figure><img src="assets/img/grupo-chile.webp" alt="Grupo de Canoa Travel en Chile" data-en-alt="Canoa Travel group in Chile" width="759" height="676" loading="lazy" decoding="async"><figcaption><b>Chile</b> <span data-en="Southern Chile">Sur de Chile</span></figcaption></figure>
-      <figure><img src="assets/img/grupo-alemania.webp" alt="Grupo de Canoa Travel en Alemania" data-en-alt="Canoa Travel group in Germany" width="819" height="619" loading="lazy" decoding="async"><figcaption><b><span data-en="Germany">Alemania</span></b> <span data-en="Group trip">Viaje en grupo</span></figcaption></figure>
-      <figure><img src="assets/img/viaje-disney.webp" alt="Grupo de Canoa Travel en Disney" data-en-alt="Canoa Travel group in Disney" width="651" height="889" loading="lazy" decoding="async"><figcaption><b>Disney</b> <span data-en="Orlando, family trip">Orlando, en familia</span></figcaption></figure>
+      <figure><button type="button" aria-label="Ampliar foto: Turquía" data-en-aria="Enlarge photo: Turkey"><img src="assets/img/grupo-turquia.webp" alt="Grupo de Canoa Travel en Turquía" data-en-alt="Canoa Travel group in Turkey" width="838" height="652" loading="lazy" decoding="async"></button><figcaption><b><span data-en="Turkey">Turquía</span></b> <span class="gt"><span data-en="Istanbul">Estambul</span></span></figcaption></figure>
+      <figure><button type="button" aria-label="Ampliar foto: Chile" data-en-aria="Enlarge photo: Chile"><img src="assets/img/grupo-chile.webp" alt="Grupo de Canoa Travel en Chile" data-en-alt="Canoa Travel group in Chile" width="759" height="676" loading="lazy" decoding="async"></button><figcaption><b>Chile</b> <span class="gt"><span data-en="Southern Chile">Sur de Chile</span></span></figcaption></figure>
+      <figure><button type="button" aria-label="Ampliar foto: Alemania" data-en-aria="Enlarge photo: Germany"><img src="assets/img/grupo-alemania.webp" alt="Grupo de Canoa Travel en Alemania" data-en-alt="Canoa Travel group in Germany" width="819" height="619" loading="lazy" decoding="async"></button><figcaption><b><span data-en="Germany">Alemania</span></b> <span class="gt"><span data-en="Group trip">Viaje en grupo</span></span></figcaption></figure>
+      <figure><button type="button" aria-label="Ampliar foto: Disney" data-en-aria="Enlarge photo: Disney"><img src="assets/img/viaje-disney.webp" alt="Grupo de Canoa Travel en Disney" data-en-alt="Canoa Travel group in Disney" width="651" height="889" loading="lazy" decoding="async"></button><figcaption><b>Disney</b> <span class="gt"><span data-en="Orlando, family trip">Orlando, en familia</span></span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -345,12 +358,12 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
     <ul class="paper">
       <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Boletos%20a%C3%A9reos.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20Flight%20tickets.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="Flight tickets">Boletos aéreos</span></b><span data-en="International flights at the best fares">Vuelos internacionales a las mejores tarifas</span></span></a></li>
       <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Reservas%20de%20hoteles.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20Hotel%20bookings.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="Hotel bookings">Reservas de hoteles</span></b><span data-en="Hotels in any city worldwide">Hoteles en cualquier ciudad del mundo</span></span></a></li>
-      <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Resorts%20nacionales%20e%20internacionales.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20National%20and%20international%20resorts.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="National and international resorts">Resorts nacionales e internacionales</span></b><span data-en="All-inclusive in the DR, Caribbean and beyond">Todo incluido en RD, Caribe y más</span></span></a></li>
+      <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Resorts%20nacionales%20e%20internacionales.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20National%20and%20international%20resorts.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="National and international resorts">Resorts nacionales e internacionales</span></b><span data-en="All-Inclusive in the DR, Caribbean and beyond">Todo Incluido en RD, Caribe y más</span></span></a></li>
       <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Seguros%20de%20viaje.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20Travel%20insurance.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="Travel insurance">Seguros de viaje</span></b><span data-en="Schengen and worldwide coverage">Cobertura Schengen y mundial</span></span></a></li>
       <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Asistencia%20de%20visados.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20Visa%20assistance.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="Visa assistance">Asistencia de visados</span></b><span data-en="We guide you through the process">Te acompañamos en el proceso</span></span></a></li>
       <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Paquetes%20a%20la%20medida.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20Custom%20packages.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="Custom packages">Paquetes a la medida</span></b><span data-en="Designed around your budget">Diseñados según tu presupuesto</span></span></a></li>
       <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Alquiler%20de%20veh%C3%ADculos.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20Car%20rental.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="Car rental">Alquiler de vehículos</span></b><span data-en="Get around at your destination">Movilidad en tu destino</span></span></a></li>
-      <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Cruceros.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20Cruises.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="Cruises">Cruceros</span></b><span data-en="Caribbean, Mediterranean and beyond">Caribe, Mediterráneo y más</span></span></a></li>
+      <li><a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20el%20servicio%20de%20Cruceros.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99m%20interested%20in%20Cruises.%20Could%20you%20send%20me%20more%20information%3F" target="_blank" rel="noopener"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="box" d="M4 6.5C11 5 19 5.200 26 6c.8 7 .7 14-.2 20.500C18 27.300 11 27.400 4.600 26.400 3.700 20 3.600 13 4 6.500Z"/><path class="tick" d="M9 15.500c2.200 2 3.800 4 5.200 6.500C18 13.500 24 6.500 31.500 2"/></svg><span><b><span data-en="Cruises">Cruceros</span></b><span data-en="Caribbean, Europe, Alaska and beyond">Caribe, Europa, Alaska y más</span></span></a></li>
     </ul>
   </div>
 </section>
@@ -359,15 +372,15 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
 <section id="nacional" class="beach">
   <div class="wrap">
     <div class="mode"><span class="caps" id="mode-label"><span data-en="Beach mode">Modo playa</span></span><button type="button" id="mode-btn" role="switch" aria-checked="true" aria-labelledby="mode-label"><span class="on">ON</span><span class="off">OFF</span><i></i></button></div>
-    <h2><span data-en="All-inclusive resorts in the Dominican Republic">Resorts todo incluido en República Dominicana</span></h2>
-    <p class="lead"><span data-en="Getaways for residents. Tell us the area and we’ll send you the best available rates.">Escapadas para residentes. Dinos la zona y te enviamos las mejores tarifas disponibles.</span></p>
+    <h2><span data-en="All-Inclusive resorts in the Dominican Republic">Resorts Todo Incluido en República Dominicana</span></h2>
+    <p class="lead"><span data-en="Family getaways or trips for two. Tell us the area and we’ll send you the best available rates.">Escapadas familiares o en pareja. Dinos la zona y te enviamos las mejores tarifas disponibles.</span></p>
   </div>
   <div class="zones">
-    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20todo%20incluido%20en%20Punta%20Cana%20para%20residentes." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20all-inclusive%20resort%20in%20Punta%20Cana." target="_blank" rel="noopener"><img src="assets/img/punta-cana.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>Punta Cana</strong><span><span data-en="Bávaro and Cap Cana">Bávaro y Cap Cana</span></span></a>
-    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20todo%20incluido%20en%20Saman%C3%A1%20para%20residentes." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20all-inclusive%20resort%20in%20Saman%C3%A1." target="_blank" rel="noopener"><img src="assets/img/samana.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>Samaná</strong><span><span data-en="Las Terrenas and Las Galeras">Las Terrenas y Las Galeras</span></span></a>
-    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20todo%20incluido%20en%20Puerto%20Plata%20para%20residentes." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20all-inclusive%20resort%20in%20Puerto%20Plata." target="_blank" rel="noopener"><img src="assets/img/puerto-plata.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>Puerto Plata</strong><span><span data-en="Playa Dorada and Cofresí">Playa Dorada y Cofresí</span></span></a>
-    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20todo%20incluido%20en%20La%20Romana%20para%20residentes." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20all-inclusive%20resort%20in%20La%20Romana." target="_blank" rel="noopener"><img src="assets/img/la-romana.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>La Romana</strong><span><span data-en="Bayahíbe and Casa de Campo">Bayahíbe y Casa de Campo</span></span></a>
-    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20todo%20incluido%20en%20Juan%20Dolio%20para%20residentes." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20all-inclusive%20resort%20in%20Juan%20Dolio." target="_blank" rel="noopener"><img src="assets/img/juan-dolio.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>Juan Dolio</strong><span><span data-en="Boca Chica and Costa del Este">Boca Chica y Costa del Este</span></span></a>
+    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20Todo%20Incluido%20en%20Punta%20Cana." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20All-Inclusive%20resort%20in%20Punta%20Cana." target="_blank" rel="noopener"><img src="assets/img/punta-cana.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>Punta Cana</strong><span><span data-en="Bávaro and Cap Cana">Bávaro y Cap Cana</span></span></a>
+    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20Todo%20Incluido%20en%20Saman%C3%A1." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20All-Inclusive%20resort%20in%20Saman%C3%A1." target="_blank" rel="noopener"><img src="assets/img/samana.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>Samaná</strong><span><span data-en="Las Terrenas and Las Galeras">Las Terrenas y Las Galeras</span></span></a>
+    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20Todo%20Incluido%20en%20Puerto%20Plata." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20All-Inclusive%20resort%20in%20Puerto%20Plata." target="_blank" rel="noopener"><img src="assets/img/puerto-plata.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>Puerto Plata</strong><span><span data-en="Playa Dorada and Cofresí">Playa Dorada y Cofresí</span></span></a>
+    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20Todo%20Incluido%20en%20La%20Romana." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20All-Inclusive%20resort%20in%20La%20Romana." target="_blank" rel="noopener"><img src="assets/img/la-romana.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>La Romana</strong><span><span data-en="Bayahíbe and Casa de Campo">Bayahíbe y Casa de Campo</span></span></a>
+    <a href="https://wa.me/18096836594?text=%C2%A1Hola!%20Quiero%20cotizar%20un%20resort%20Todo%20Incluido%20en%20Juan%20Dolio." data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20quote%20for%20an%20All-Inclusive%20resort%20in%20Juan%20Dolio." target="_blank" rel="noopener"><img src="assets/img/juan-dolio.webp" alt="" width="700" height="467" loading="lazy" decoding="async"><strong>Juan Dolio</strong><span><span data-en="Boca Chica and Costa del Este">Boca Chica y Costa del Este</span></span></a>
   </div>
 </section>
 
@@ -377,7 +390,7 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
   <div class="wrap"><div class="cruise-in">
     <h2 class="lockup"><span class="caps"><span data-en="Your next trip could be">Tu próximo viaje puede ser</span></span> <span class="script"><span data-en="at sea">en alta mar</span></span></h2>
     <p><span data-en="We help you pick the right cruise line, cabin and shore excursions.">Te asesoramos con la naviera, la cabina y las excursiones ideales para ti.</span></p>
-    <dl><div><dt><span data-en="Departures">Salidas</span></dt><dd><span data-en="From Florida and Puerto Rico">Desde Florida y Puerto Rico</span></dd></div><div><dt><span data-en="Visiting">Visitando</span></dt><dd><span data-en="Caribbean and Mediterranean">Caribe y Mediterráneo</span></dd></div></dl>
+    <div class="visit"><h3><span data-en="Visiting">Visitando</span></h3><ul><li>Australia</li><li><span data-en="Caribbean">Caribe</span></li><li><span data-en="Europe">Europa</span></li><li>Alaska</li><li><span data-en="Canada">Canadá</span></li><li>Asia</li></ul></div>
     <a class="btn" href="https://wa.me/18096836594?text=%C2%A1Hola!%20Me%20interesa%20cotizar%20un%20crucero.%20%C2%BFPueden%20darme%20informaci%C3%B3n%3F" data-en-href="https://wa.me/18096836594?text=Hello!%20I%E2%80%99d%20like%20a%20cruise%20quote.%20Could%20you%20send%20me%20information%3F" target="_blank" rel="noopener"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> <span data-en="Quote my cruise">Cotizar mi crucero</span></a>
   </div></div>
 </section>
@@ -402,7 +415,7 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
     <div>
       <h2 class="lockup"><span class="caps"><span data-en="Over 10 years">Más de 10 años</span></span> <span class="script"><span data-en="traveling together">viajando juntos</span></span></h2>
       <p class="lead"><span data-en="Hear from people who already traveled with Canoa Travel. No scripts: real experiences told by our clients.">Escucha a quienes ya viajaron con Canoa Travel. Sin guiones: experiencias reales contadas por nuestros clientes.</span></p>
-      <dl class="trust"><div><dt><span data-en="Established in 2014">Empresa constituida en 2014</span></dt><dd><span data-en="Over a decade operating formally as a travel agency and tour operator in the Dominican Republic.">Más de una década operando formalmente como agencia de viajes y tour operador en República Dominicana.</span></dd></div><div><dt><span data-en="Registered State Supplier">Proveedor del Estado</span></dt><dd><span data-en="Listed in the State Suppliers Registry (RPE) as a women-led SME.">Inscrita en el Registro de Proveedores del Estado (RPE) bajo la modalidad MIPYMES Mujeres.</span></dd></div><div><dt><span data-en="Corporate services">Servicios empresariales</span></dt><dd><span data-en="We provide travel services to companies and institutions: tickets, groups and corporate events.">Proveemos servicios de viaje a empresas e instituciones: pasajes, grupos y eventos corporativos.</span></dd></div><div><dt><span data-en="Full support">Acompañamiento total</span></dt><dd><span data-en="We assist you before, during and after your trip, with personalized attention at every step.">Te asistimos antes, durante y después del viaje, con atención personalizada en cada paso.</span></dd></div></dl>
+      <dl class="trust"><div><dt><span data-en="Established in 2015">Empresa constituida en 2015</span></dt><dd><span data-en="Over a decade operating formally as a travel agency and tour operator in the Dominican Republic.">Más de una década operando formalmente como agencia de viajes y tour operador en República Dominicana.</span></dd></div><div><dt><span data-en="Registered State Supplier">Proveedor del Estado</span></dt><dd><span data-en="Listed in the State Suppliers Registry (RPE) as a women-led SME.">Inscrita en el Registro de Proveedores del Estado (RPE) bajo la modalidad MIPYMES Mujeres.</span></dd></div><div><dt><span data-en="Corporate services">Servicios empresariales</span></dt><dd><span data-en="We provide travel services to companies and institutions: tickets, groups and corporate events.">Proveemos servicios de viaje a empresas e instituciones: pasajes, grupos y eventos corporativos.</span></dd></div><div><dt><span data-en="Full support">Acompañamiento total</span></dt><dd><span data-en="We assist you before, during and after your trip, with personalized attention at every step.">Te asistimos antes, durante y después del viaje, con atención personalizada en cada paso.</span></dd></div></dl>
     </div>
   </div>
 </section>
@@ -442,6 +455,11 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
 </section>
 </main>
 
+<dialog id="gal" aria-label="Galería de fotos" data-en-aria="Photo gallery"><div>
+  <img alt="" src="data:,">
+  <p><b></b> <span class="gc"></span></p>
+  <nav><button type="button" data-g="-1" aria-label="Foto anterior" data-en-aria="Previous photo">‹</button><span class="gn"></span><button type="button" data-g="1" aria-label="Foto siguiente" data-en-aria="Next photo">›</button><button type="button" class="btn small" data-x><span data-en="Close">Cerrar</span></button></nav>
+</div></dialog>
 <footer>
   <div class="wrap foot">
     <img src="assets/img/logo.webp" alt="Canoa Travel SRL" width="400" height="217" loading="lazy">
@@ -493,6 +511,23 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
   $('mode-btn').addEventListener('click',function(){var on=this.getAttribute('aria-checked')!=='true';this.setAttribute('aria-checked',on);$('nacional').classList.toggle('stress',!on)});
   if('IntersectionObserver' in window){var seen={};var io=new IntersectionObserver(function(x){x.forEach(function(k){seen[k.target.id]=k.isIntersecting});document.querySelector('.fab').classList.toggle('away',!!(seen['quote-form']||seen['contact-form']))});io.observe($('quote-form'));io.observe($('contact-form'))}
   $('yr').textContent=Math.max(2026,new Date().getFullYear());
+  // Galeria: toca una foto para ampliarla. Para agregar fotos, copia un <figure> dentro de .snaps
+  var gal=$('gal'),shots=[].slice.call(document.querySelectorAll('.snaps figure')),gi=0;
+  function shot(i){
+    gi=(i+shots.length)%shots.length;var im=shots[gi].querySelector('img'),g=gal.querySelector('img');
+    g.src=im.src;g.alt=im.alt;gal.querySelector('b').textContent=shots[gi].querySelector('b').textContent;
+    gal.querySelector('.gc').textContent=shots[gi].querySelector('.gt').textContent;
+    gal.querySelector('.gn').textContent=(gi+1)+' / '+shots.length;
+  }
+  shots.forEach(function(f,i){f.querySelector('button').addEventListener('click',function(){shot(i);gal.showModal()})});
+  gal.addEventListener('click',function(e){
+    var b=e.target.closest('button');
+    if(e.target===gal||(b&&b.hasAttribute('data-x')))gal.close();
+    else if(b)shot(gi+ +b.dataset.g);
+  });
+  gal.addEventListener('keydown',function(e){if(e.key==='ArrowRight')shot(gi+1);if(e.key==='ArrowLeft')shot(gi-1)});
+  var tx=null;gal.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  gal.addEventListener('touchend',function(e){if(tx===null)return;var d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>45)shot(gi+(d<0?1:-1))});
   // Calendario de ida y regreso, compartido por los dos formularios
   var MES={es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
   var DIA={es:['L','M','M','J','V','S','D'],en:['M','T','W','T','F','S','S']};
