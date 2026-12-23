@@ -31,11 +31,7 @@
  "image": "https://canoatravel.com/nueva/assets/img/og.jpg",
  "foundingDate": "2014",
  "email": "reservas@canoatravel.com",
- "telephone": [
-  "+1-809-683-6594",
-  "+1-829-980-6241",
-  "+1-809-299-6241"
- ],
+ "telephone": "+1-809-683-6594",
  "address": {
   "@type": "PostalAddress",
   "streetAddress": "Ave. Lope de Vega #83, 2do nivel, Ens. La Fe",
@@ -104,10 +100,29 @@ h1 .script{display:block;font-size:clamp(3.2rem,8.2vw,6.6rem);line-height:.95;ma
 .q-tab[aria-pressed=true]{background:#fff;color:var(--navy)}
 .fields{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;background:#fff;padding:20px;border-radius:0 12px 12px 12px;box-shadow:0 14px 40px rgba(10,60,110,.28)}
 label{font-weight:700;font-size:.88rem;color:var(--navy);display:block}
-.fields label{flex:1 1 150px}.fields #q-from-wrap{flex:1.2 1 195px}.fields .grow{flex:1.8 1 250px}.fields .btn{flex:1 0 auto}
+.fields label{flex:1 1 150px}.fields #q-from-wrap{flex:1 0 205px}.fields .grow{flex:1.6 1 215px}.fields .btn{flex:1 0 auto}
 input,textarea{display:block;width:100%;margin-top:6px;min-height:50px;padding:11px 13px;border:2px solid #a9bfd6;border-radius:8px;background:#fff;color:var(--ink);font:500 1rem Montserrat,sans-serif}
 input:focus,textarea:focus{border-color:var(--ocean);outline:2px solid var(--ocean);outline-offset:0}
 ::placeholder{color:#5d6f8c;opacity:1}
+
+.date{cursor:pointer;padding-right:42px;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312306b' stroke-width='2.2' stroke-linecap='round'%3E%3Crect x='3.500' y='5' width='17' height='15.500' rx='2'/%3E%3Cpath d='M3.500 10h17M8 2.800v4M16 2.800v4'/%3E%3C/svg%3E") no-repeat right 12px center/20px}
+.fields .when{flex:1.3 1 215px}.fields .when+label{flex:.7 1 105px}
+.cal{position:absolute;z-index:70;width:344px;max-width:calc(100vw - 24px);background:#fff;color:var(--ink);border-radius:12px;padding:16px;box-shadow:0 16px 50px rgba(10,40,90,.38)}
+.cal-h{display:flex;align-items:center;justify-content:space-between}
+.cal-h b{font:700 1.45rem/1.2 Antonio,sans-serif;text-transform:uppercase;color:var(--navy)}
+.cal-h button{width:44px;height:44px;border:0;border-radius:8px;background:var(--shallow);color:var(--navy);font:700 1.6rem/1 Montserrat,sans-serif;cursor:pointer}
+.cal p{text-align:center;font-weight:600;font-size:.92rem;margin:8px 0}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);row-gap:2px;text-align:center}
+.cal-g span{font-size:.8rem;font-weight:700;color:#5d6f8c;line-height:28px}
+.cal-g button{height:42px;border:0;border-radius:8px;background:none;color:var(--navy);font:600 .95rem Montserrat,sans-serif;cursor:pointer;padding:0}
+.cal-g button:hover:not(:disabled){background:var(--shallow)}
+.cal button:disabled{color:#a3b1c4;cursor:default;opacity:.75}
+.cal-g .mid{background:var(--shallow);border-radius:0}
+.cal-g .sel,.cal-g .sel:hover:not(:disabled){background:var(--ocean);color:#fff}
+.cal-g .r.a{border-radius:8px 0 0 8px}.cal-g .r.b{border-radius:0 8px 8px 0}
+.cal-f{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}
+.cal-f [data-flex]{border:0;background:none;color:var(--navy);font:600 .9rem Montserrat,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:12px 0}
+.cal-f .btn{min-height:44px}
 
 .groups{overflow:clip;padding:clamp(60px,9vw,110px) 0 clamp(50px,7vw,90px)}
 .snaps{position:relative;display:grid;grid-template-columns:1.18fr 1fr 1.1fr .86fr;gap:22px;align-items:center;margin-top:46px}
@@ -227,7 +242,9 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
  .hero-in{padding-top:36px}
  h1 .caps{font-size:clamp(3rem,16.5vw,5rem)}h1 .script{font-size:clamp(2.9rem,14.5vw,4.6rem)}
  .tabs{gap:3px}.q-tab{flex:1;justify-content:center;padding:0 6px;font-size:.88rem}
- .fields{padding:16px;border-radius:0 0 12px 12px}.fields label{flex:1 1 calc(50% - 7px);min-width:0}.fields #q-from-wrap,.fields .grow,.fields .btn{flex:1 1 100%}
+ .fields{padding:16px;border-radius:0 0 12px 12px}.fields label{flex:1 1 calc(50% - 7px);min-width:0}.fields #q-from-wrap,.fields .grow,.fields .when,.fields .btn{flex:1 1 100%}
+ .cal{position:fixed;left:0;right:0;bottom:0;top:auto;width:100%;max-width:none;border-radius:16px 16px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom));box-shadow:0 0 0 100vmax rgba(8,36,80,.5)}
+ .cal-g button{height:46px}
  .snaps{gap:20px 10px}.snaps figure{padding:8px 8px 10px}.snaps figure:nth-of-type(2){transform:translateY(12px) rotate(1.6deg)}.snaps figure:nth-of-type(3){transform:rotate(1deg)}.snaps figure:nth-of-type(4){transform:translateY(16px) rotate(-1.8deg)}
  .snaps figure:nth-of-type(4) img{aspect-ratio:4/3.5}
  .snaps figcaption{font-size:.84rem}
@@ -278,7 +295,7 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
       <div class="fields">
         <label id="q-from-wrap"><span data-en="From">Origen</span><input id="q-from" value="Santo Domingo (SDQ)"></label>
         <label class="grow"><span data-en="Destination">Destino</span><input id="q-dest" required placeholder="Madrid, Miami, Estambul…"></label>
-        <label><span data-en="Dates">Fechas</span><input id="q-dates" placeholder="22 al 27 mar" data-en-ph="Mar 22 to 27"></label>
+        <label class="when"><span data-en="Dates">Fechas</span><input id="q-dates" class="date" readonly autocomplete="off" aria-haspopup="dialog" aria-expanded="false" placeholder="Elige tus fechas" data-en-ph="Pick your dates"></label>
         <label><span data-en="Travelers">Personas</span><input id="q-pax" placeholder="2 adultos" data-en-ph="2 adults"></label>
         <button type="submit" class="btn"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> <span data-en="Get a quote on WhatsApp">Cotizar por WhatsApp</span></button>
       </div>
@@ -407,7 +424,7 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
       <h2 class="lockup"><span class="caps"><span data-en="Get your quote">Cotiza tu viaje</span></span> <span class="script"><span data-en="today">hoy mismo</span></span></h2>
       <p class="lead"><span data-en="Tell us where you want to go and our reservations team will reply with the best option.">Cuéntanos a dónde quieres ir y nuestro equipo de reservas te responde con la mejor opción.</span></p>
       <address>
-        <p><i aria-hidden="true" class="fa-solid fa-phone"></i><span><a href="tel:+18096836594">+1 (809) 683-6594</a><a href="tel:+18299806241">+1 (829) 980-6241</a><a href="tel:+18092996241">+1 (809) 299-6241</a></span></p>
+        <p><i aria-hidden="true" class="fa-solid fa-phone"></i><span><a href="tel:+18096836594">+1 (809) 683-6594</a></span></p>
         <p><i aria-hidden="true" class="fa-solid fa-envelope"></i><span><a href="mailto:reservas@canoatravel.com">reservas@canoatravel.com</a></span></p>
         <p><i aria-hidden="true" class="fa-solid fa-location-dot"></i><span><a href="https://maps.google.com/?q=Canoa+Travel+Ave+Lope+de+Vega+83+Santo+Domingo" target="_blank" rel="noopener">Ave. Lope de Vega #83, 2do nivel, Ens. La Fe, Santo Domingo</a></span></p>
       </address>
@@ -416,7 +433,7 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
       <label><span data-en="Full name">Nombre completo</span><input id="rf-name" required autocomplete="name"></label>
       <label><span data-en="Phone or WhatsApp">Teléfono o WhatsApp</span><input id="rf-phone" type="tel" autocomplete="tel"></label>
       <label><span data-en="Destination or service">Destino o servicio</span><input id="rf-dest" required></label>
-      <label><span data-en="Travel dates">Fechas de viaje</span><input id="rf-dates"></label>
+      <label><span data-en="Travel dates">Fechas de viaje</span><input id="rf-dates" class="date" readonly autocomplete="off" aria-haspopup="dialog" aria-expanded="false" placeholder="Elige tus fechas" data-en-ph="Pick your dates"></label>
       <label class="full"><span data-en="Tell us more">Cuéntanos más</span><textarea id="rf-msg" rows="4" placeholder="Número de personas, presupuesto, ocasión especial…" data-en-ph="Number of travelers, budget, special occasion…"></textarea></label>
       <button type="submit" class="btn" value="wa"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> <span data-en="Send via WhatsApp">Enviar por WhatsApp</span></button>
       <button type="submit" class="btn line dark" value="mail"><i aria-hidden="true" class="fa-solid fa-envelope"></i> <span data-en="Send by email">Enviar por correo</span></button>
@@ -446,7 +463,7 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
     Object.keys(attrs).forEach(function(k){document.querySelectorAll('[data-en-'+k+']').forEach(function(e){swap(e,'data-en-'+k,function(){return e.getAttribute(attrs[k])},function(v){e.setAttribute(attrs[k],v)})})});
     $('lang-label').textContent=lang==='es'?'EN':'ES';
     $('lang-btn').setAttribute('aria-label',lang==='es'?'Switch to English':'Cambiar a español');
-    setTab(tab);
+    setTab(tab);show('q-dates');show('rf-dates');closeCal();
   }
   function setTab(t){
     tab=t;
@@ -476,6 +493,72 @@ footer{border-top:6px solid var(--sky);padding:34px 0 40px}
   $('mode-btn').addEventListener('click',function(){var on=this.getAttribute('aria-checked')!=='true';this.setAttribute('aria-checked',on);$('nacional').classList.toggle('stress',!on)});
   if('IntersectionObserver' in window){var seen={};var io=new IntersectionObserver(function(x){x.forEach(function(k){seen[k.target.id]=k.isIntersecting});document.querySelector('.fab').classList.toggle('away',!!(seen['quote-form']||seen['contact-form']))});io.observe($('quote-form'));io.observe($('contact-form'))}
   $('yr').textContent=Math.max(2026,new Date().getFullYear());
+  // Calendario de ida y regreso, compartido por los dos formularios
+  var MES={es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+  var DIA={es:['L','M','M','J','V','S','D'],en:['M','T','W','T','F','S','S']};
+  var TX={es:{go:'Elige la fecha de salida',back:'Ahora elige el regreso',done:'Tus fechas están elegidas',ok:'Listo',flex:'Aún no tengo fechas',flexV:'Fechas flexibles',one:'Salida ',prev:'Mes anterior',next:'Mes siguiente',dlg:'Fechas de viaje'},en:{go:'Pick your departure date',back:'Now pick your return',done:'Your dates are set',ok:'Done',flex:'I don’t have dates yet',flexV:'Flexible dates',one:'Departing ',prev:'Previous month',next:'Next month',dlg:'Travel dates'}};
+  var picks={'q-dates':{},'rf-dates':{}},calFor=null,view=null,cal=document.createElement('div');
+  cal.className='cal';cal.hidden=true;cal.setAttribute('role','dialog');document.body.appendChild(cal);
+  function today(){var d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
+  function fmt(d){var m=MES[lang][d.getMonth()].slice(0,3);return lang==='es'?d.getDate()+' '+m+' '+d.getFullYear():m+' '+d.getDate()+', '+d.getFullYear()}
+  function long(d){return lang==='es'?d.getDate()+' de '+MES.es[d.getMonth()]+' de '+d.getFullYear():MES.en[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear()}
+  function range(a,b){
+    var A=MES[lang][a.getMonth()].slice(0,3),B=MES[lang][b.getMonth()].slice(0,3),y=a.getFullYear()===b.getFullYear(),m=y&&A===B;
+    return lang==='es'?a.getDate()+(m?'':' '+A)+(y?'':' '+a.getFullYear())+' al '+b.getDate()+' '+B+' '+b.getFullYear():A+' '+a.getDate()+(y?'':', '+a.getFullYear())+' to '+(m?'':B+' ')+b.getDate()+', '+b.getFullYear();
+  }
+  function show(id){var p=picks[id],t=TX[lang];$(id).value=p.flex?t.flexV:p.a?(p.b?range(p.a,p.b):t.one+fmt(p.a)):''}
+  function draw(focus){
+    var p=picks[calFor],t=TX[lang],y=view.getFullYear(),m=view.getMonth(),now=today(),h='';
+    var first=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate();
+    var atStart=y===now.getFullYear()&&m===now.getMonth();
+    h+='<div class="cal-h"><button type="button" data-m="-1" aria-label="'+t.prev+'"'+(atStart?' disabled':'')+'>‹</button><b aria-live="polite">'+MES[lang][m]+' '+y+'</b><button type="button" data-m="1" aria-label="'+t.next+'">›</button></div>';
+    h+='<p>'+(p.b?t.done:p.a?t.back:t.go)+'</p><div class="cal-g">';
+    DIA[lang].forEach(function(d){h+='<span aria-hidden="true">'+d+'</span>'});
+    for(var i=0;i<first;i++)h+='<span></span>';
+    for(var d=1;d<=n;d++){
+      var x=new Date(y,m,d),c='';
+      if(p.a&&+x===+p.a)c+=' sel a';if(p.b&&+x===+p.b)c+=' sel b';if(p.a&&p.b&&x>p.a&&x<p.b)c+=' mid';if(p.a&&p.b)c+=' r';
+      h+='<button type="button" data-d="'+d+'" class="'+c.trim()+'" aria-label="'+long(x)+'"'+(/sel/.test(c)?' aria-pressed="true"':'')+(x<now?' disabled':'')+'>'+d+'</button>';
+    }
+    h+='</div><div class="cal-f"><button type="button" data-flex>'+t.flex+'</button><button type="button" class="btn" data-ok>'+t.ok+'</button></div>';
+    cal.innerHTML=h;cal.setAttribute('aria-label',t.dlg);
+    if(focus){var f=cal.querySelector('[data-d="'+focus+'"]:not(:disabled)')||cal.querySelector('[data-d]:not(:disabled)');if(f)f.focus({preventScroll:true})}
+  }
+  function openCal(id){
+    calFor=id;var p=picks[id],s=p.a||today();view=new Date(s.getFullYear(),s.getMonth(),1);cal.hidden=false;draw(s.getDate());
+    $(id).setAttribute('aria-expanded','true');
+    if(innerWidth>700){
+      var r=$(id).getBoundingClientRect(),w=cal.offsetWidth,hh=cal.offsetHeight,up=innerHeight-r.bottom<hh+12&&r.top-80>hh;
+      cal.style.left=Math.max(12,Math.min(r.left,document.documentElement.clientWidth-w-12))+scrollX+'px';
+      cal.style.top=(up?r.top-hh-8:r.bottom+8)+scrollY+'px';
+      var over=cal.getBoundingClientRect().bottom+12-innerHeight;if(over>0)scrollBy({top:over});
+    }else{cal.style.left=cal.style.top=''}
+  }
+  function closeCal(back){if(!calFor)return;var id=calFor;calFor=null;cal.hidden=true;$(id).setAttribute('aria-expanded','false');if(back)$(id).focus({preventScroll:true})}
+  Object.keys(picks).forEach(function(id){
+    var f=$(id);
+    f.addEventListener('click',function(){if(calFor===id)closeCal();else openCal(id)});
+    f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '||e.key==='ArrowDown'){e.preventDefault();openCal(id)}});
+  });
+  cal.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;var p=picks[calFor];
+    if(b.dataset.m){view=new Date(view.getFullYear(),view.getMonth()+ +b.dataset.m,1);draw();var k=cal.querySelector('[data-m="'+b.dataset.m+'"]:not(:disabled)')||cal.querySelector('[data-m="1"]');k.focus({preventScroll:true});return}
+    if(b.hasAttribute('data-flex')){picks[calFor]={flex:true};show(calFor);closeCal(true);return}
+    if(b.hasAttribute('data-ok')){closeCal(true);return}
+    var x=new Date(view.getFullYear(),view.getMonth(),+b.dataset.d);
+    if(!p.a||p.b||x<p.a)picks[calFor]={a:x};else if(+x!==+p.a)p.b=x;
+    show(calFor);draw(+b.dataset.d);
+  });
+  cal.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){closeCal(true);return}
+    var s={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key],d=e.target.dataset&&e.target.dataset.d;
+    if(!s||!d)return;e.preventDefault();
+    var x=new Date(view.getFullYear(),view.getMonth(),+d+s);if(x<today())return;
+    if(x.getMonth()!==view.getMonth())view=new Date(x.getFullYear(),x.getMonth(),1);
+    draw(x.getDate());
+  });
+  document.addEventListener('pointerdown',function(e){if(calFor&&!cal.contains(e.target)&&e.target!==$(calFor))closeCal()});
+  addEventListener('resize',function(){if(innerWidth!==calW){calW=innerWidth;closeCal()}});var calW=innerWidth;
   var saved=null;try{saved=localStorage.getItem('canoa-lang')}catch(e){}
   var first=saved==='es'||saved==='en'?saved:((navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en');
   if(first!==lang){lang=first;apply()}
